@@ -1,0 +1,801 @@
+patient_id,full_name,gender,date_of_birth,phone,email,insurance_provider
+1,Sarah Moses,female,"November 08, 2015",,sarah.moses@yahoo.com,bluecross
+2,Roy Dawson,m,10/15/1953,418-652-0575,,MEDICARE
+3,Cindy Castro,f,07-06-59,037.583.0945,cindy_castro@gmail.com,Cigna Health
+4,Jacob King,MALE,05-23-91,476.044.0907,"jacob.king@gmail,com",UnitedHealth
+5,Mr. John Wells PhD,MALE,03-05-84,,mr.johnwellsphd@outlook.com,Aetna
+6,Rhonda Johnson,F,01-05-06,unknown,rhonda_johnson@gmial.com,Cigna
+7,Samuel Rios,m,1980-01-12,958.066.0138,samuelrios@gmial.com,Medi-care
+8,Deborah Thompson,female,,8620448515,"deborahthompson@gmail,com",UHC
+9,Sara Miller,F,09/03/1991,2125902035,,CIGNA
+10,Sherry Harding,FEMALE,1963-09-30,0642429563,sherry.harding@gmial.com,Blue Cross
+11,Denise Gonzalez,female,"January 11, 1972",unknown,denisegonzalez@gmial.com,Cigna
+12,Kevin Moore,M,1970-03-05,N/A,"kevinmoore@gmail,com",Cigna Health
+13,Andre Wilson,male,1991-05-12,9559690515,andre.wilson@gmial.com,medicaid
+14,Adam Fisher,M,08-24-88,5427820797,adamfisher@yahoo.com,
+15,Melissa Simon,female,05-07-18,unknown,melissa.simon@hotmail.com,MEDICAID
+16,Debra Ray,Female,,(498) 392-2501,"debraray@gmail,com",Aetna Inc.
+17,Pamela Solis,female,10-01-57,(023) 244-1233,pamela_solis@hotmail.com,medicare
+18,Misty Moore,FEMALE,11-30-99,(517) 863-7673,mistymoore@gmail.com,Aetnaa
+19,Anne Anderson,FEMALE,01-Jul-1997,6968157903,anne.anderson@yahoo.com,aetna
+20,Cassandra Young,f,1968-11-03,996.132.7303,cassandra_young@yahoo.com,United Health
+21,Anna Cruz,F,10/12/1972,(467) 046-2268,anna.cruz@yahoo.com,Self-Pay
+22,Julie Miller,Female,"February 21, 1968",unknown,"julie.miller@gmail,com",N/A
+23,Elizabeth Green,f,04-17-05,5758512686,elizabeth.green@outlook.com,self pay
+24,Angela Smith,Female,1931-01-04,N/A,angela_smith@outlook.com,Medicaid
+25,Kyle Wood,MALE,2006-06-01,N/A,kyle.wood@hotmail.com,medicare
+26,Linda Howard,female,,unknown,lindahoward@gmial.com,Blue Cross
+27,Miss Dana Petersen,Female,02/08/1985,502.916.8154,miss.dana.petersen@yahoo.com,medicaid
+28,Alex Clements,m,08/25/2004,+13944988305,alexclements@hotmail.com,medicare
+29,Daniel Walls,M,,,danielwalls@outlook.com,Medicaid
+30,Melissa Lopez,FEMALE,"April 05, 1981",+14406306244,melissa_lopez@outlook.com,Medicaid
+31,Rachel Reid,F,"January 22, 1994",5319497969,rachel.reid@gmail.com,N/A
+32,James Spears,m,05/27/1963,unknown,james_spears@gmail.com,Cigna
+33,Mary Duncan,Female,17-Aug-1984,1385445770,"mary_duncan@gmail,com",unitedhealth
+34,Kevin Weber,MALE,05/30/2008,+18736826911,kevin_weber@hotmail.com,aetna
+35,Christine Rodriguez,f,12/09/2009,N/A,christinerodriguez@hotmail.com,medicaid
+36,Michael Schultz,Male,08/05/1969,636.774.7226,"michaelschultz@gmail,com",self pay
+37,Kim Cook,Female,12/08/2010,+19666309329,kim_cook@outlook.com,Medi-care
+38,Zachary Greene,Male,11-23-74,,zachary_greene@yahoo.com,United Health
+39,Tony Nguyen,M,29-Mar-1973,+11509688327,"tony.nguyen@gmail,com",medicare
+40,Shaun Thompson,M,2001-02-06,+11039773973,shaunthompson@gmial.com,MEDICAID
+41,William Porter,MALE,07/23/1964,N/A,williamporter@yahoo.com,UHC
+42,Tyler Ware,male,2016-07-18,N/A,tyler.ware@yahoo.com,Medicare
+43,Caleb Thomas,MALE,04-23-76,+15652373415,caleb.thomas@hotmail.com,Aetna
+44,Benjamin Nolan,m,12/15/1981,+14757494902,benjamin_nolan@hotmail.com,Blue-Cross
+45,Donna Walker,f,06/19/1984,N/A,donna_walker@gmail.com,medicaid
+46,Shannon Scott,Female,12-01-04,N/A,shannonscott@yahoo.com,MEDICAID
+47,Carolyn Cooper,F,09/26/1999,856.728.7276,carolyncooper@outlook.com,United Health
+48,Travis Peterson,male,01-15-49,N/A,travis.peterson@yahoo.com,Medicaid
+49,Patrick Cox,male,"March 18, 1957",N/A,patrickcox@yahoo.com,medicare
+50,Dana Robles,f,06/01/1967,209-484-1312,danarobles@outlook.com,Aetna Inc.
+51,Amy Perez,f,26-Apr-1963,051.371.7173,"amy_perez@gmail,com",CIGNA
+52,Leah George,f,,(617) 399-7046,"leah_george@gmail,com",UHC
+53,Katherine Thompson,Female,05-Aug-1988,483.548.8471,,Self-Pay
+54,Theresa Freeman MD,FEMALE,03/03/1981,1641758231,theresa.freeman.md@gmail.com,MEDICARE
+55,Cindy Shaw,F,10-10-10,N/A,cindy_shaw@gmial.com,UnitedHealth
+56,Leonard Moore,male,19-Jul-1983,347.452.4555,"leonard.moore@gmail,com",MEDICAID
+57,Jessica Long,Female,"June 06, 1958",(652) 740-3344,jessica_long@gmial.com,N/A
+58,Allison Simmons,Female,1994-08-25,N/A,allison_simmons@hotmail.com,BLUECROSS
+59,John Griffith,m,19-May-1961,N/A,john_griffith@hotmail.com,Cigna
+60,Jeffrey Mitchell,m,06-16-80,unknown,jeffreymitchell at hotmail.com,medicaid
+61,Kenneth Farmer,male,11-24-08,021.557.3257,kennethfarmer@gmail.com,self pay
+62,Jack Gonzalez,MALE,2003-11-12,2166670808,jack.gonzalez@gmail.com,Aetna Inc.
+63,Krystal Forbes,Female,1962-12-26,+19511918182,"krystalforbes@gmail,com",UHC
+64,Ryan Miller,male,,(647) 725-1295,,MEDICARE
+65,Priscilla Stevenson,Female,01-Jun-1979,N/A,priscillastevenson@hotmail.com,cigna
+66,Daniel Craig,male,1987-06-01,unknown,,aetna
+67,Lindsay Kirk,female,07/13/1977,553-334-2643,lindsay_kirk@yahoo.com,cigna
+68,Claudia Kelly,f,08-07-64,,claudiakelly@yahoo.com,Aetna Inc.
+69,Stephanie Gonzales,Female,"February 01, 1952",(607) 763-3691,stephaniegonzales@gmial.com,Aetna
+70,Christopher Gentry,m,09-May-1951,795.563.3185,christopher.gentry@gmail.com,bluecross
+71,Katie Duffy,F,1974-04-10,,katie_duffy@gmail.com,MEDICARE
+72,James Fisher,male,1985-01-05,unknown,james_fisher@gmail.com,N/A
+73,Sarah Thompson,Female,1979-07-25,270-093-4596,sarah_thompson@gmail.com,aetna
+74,Jennifer Thompson,f,02-10-71,+12073465495,"jenniferthompson@gmail,com",Medicare
+75,Alexander Johnson,Male,04-Aug-1971,086.982.2105,alexander.johnson@gmail.com,UHC
+76,Brandon Mcneil,M,"June 11, 1955",872-904-7742,brandon.mcneil@hotmail.com,UnitedHealth
+77,Kimberly Krueger,f,07-25-39,+13238223116,"kimberlykrueger at gmail,com",BLUECROSS
+78,Lisa Wright,female,06-Apr-1986,N/A,lisa_wright@outlook.com,Aetnaa
+79,Kerry Michael,MALE,06/24/1938,(202) 032-6509,kerrymichael@outlook.com,Aetnaa
+80,Scott Lopez,male,17-Apr-1958,9487148552,scottlopez@gmial.com,AETNA
+81,Robert Freeman,male,"March 01, 1984",unknown,,UHC
+82,Bryan Marquez,M,1952-05-14,681-826-8323,bryan_marquez@gmail.com,Aetna Inc.
+83,Christina Garner,FEMALE,05/20/1948,085.838.2521,"christina.garner@gmail,com",MEDICAID
+84,Madison Trevino,female,02-23-91,6340646867,madisontrevino@hotmail.com,AETNA
+85,Chad Hurley,M,02/19/1947,4399106227,chad.hurley@gmial.com,United Health
+86,Pamela Roman,f,1960-03-17,+16933513426,pamelaroman@yahoo.com,United Health
+87,Patrick Blackburn,male,05/19/1934,+14501848197,patrickblackburn@hotmail.com,MEDICAID
+88,Jeffrey Short,M,"February 04, 1990",unknown,jeffreyshort@gmial.com,aetna
+89,Courtney Garcia,female,"July 20, 1989",6014448564,"courtney.garcia@gmail,com",UnitedHealth
+90,Bradley Garcia PhD,MALE,03/31/2022,+19641789969,bradley.garcia.phd@gmail.com,Medicaid
+91,Timothy Reyes,Male,12/16/1969,113-599-6605,timothy_reyes@gmial.com,N/A
+92,Jeremiah Murray,Male,1974-04-25,+13920514607,jeremiah.murray@yahoo.com,CIGNA
+93,Dawn Cardenas,F,"August 08, 1993",N/A,"dawn.cardenas@gmail,com",Medicaid
+94,Nicole Norman,female,1983-05-30,598.354.1165,nicole_norman@outlook.com,BLUECROSS
+95,Margaret Sherman,F,"April 16, 2008",unknown,margaretsherman@outlook.com,Medi-care
+96,Katie May,F,24-Jul-1958,N/A,"katie_may@gmail,com",medicaid
+97,Kim Sanders,F,02-13-91,9153703824,"kim_sanders@gmail,com",BLUECROSS
+98,Courtney Neal,f,,unknown,courtney.neal@gmial.com,medicare
+99,Yvette Lee,FEMALE,10-22-84,(964) 546-5535,yvette_lee@outlook.com,MEDICAID
+100,Billy Steele,m,1997-01-20,218-785-1935,,N/A
+101,Matthew Spencer,M,18-Mar-1990,N/A,matthew.spencer@hotmail.com,UnitedHealth
+102,Kristin Brown,female,12/18/2009,unknown,kristinbrown@hotmail.com,medicaid
+103,Daniel Hayes MD,M,"December 07, 1971",unknown,daniel.hayes.md@hotmail.com,
+104,Raymond Jones,male,09/21/1989,339-220-7151,raymondjones@outlook.com,UHC
+105,Jennifer Haynes,female,,252.145.2647,"jenniferhaynes@gmail,com",Aetnaa
+106,David Gonzalez,M,1987-01-24,N/A,david_gonzalez@yahoo.com,MEDICARE
+107,Tracey Rice,F,16-Jun-1954,(099) 512-3972,tracey.rice@outlook.com,United Health
+108,William Davis,M,09/13/1965,272-827-0908,william.davis at yahoo.com,cigna
+109,Riley Martinez,m,"October 07, 1980",298-217-3929,rileymartinez@gmial.com,UHC
+110,Teresa Mcfarland,female,28-Aug-1949,153.523.7360,teresa.mcfarland@hotmail.com,
+111,Thomas Morse,Male,"March 10, 1962",unknown,thomasmorse@outlook.com,
+112,Phillip Carter,MALE,03/04/1931,+11707158796,phillip_carter@gmial.com,MEDICAID
+113,Wendy Townsend,F,"July 12, 1990",149.982.5080,wendytownsend@yahoo.com,AETNA
+114,Eric Lopez,male,1980-03-28,2850317235,eric.lopez@outlook.com,Medi-care
+115,Christina Clark,female,"November 22, 1949",+11403526356,christina.clark@gmial.com,MEDICAID
+116,Brenda Sanchez,F,05-Aug-2012,unknown,brendasanchez@gmail.com,medicare
+117,Adam Schwartz,Male,1955-04-18,1112712852,adam_schwartz@gmail.com,Medi-care
+118,Dawn Becker,f,22-Jan-1973,494.116.3187,dawnbecker@outlook.com,UHC
+119,Joseph Johnson,m,10-May-1999,N/A,joseph_johnson@gmail.com,Cigna
+120,Jeremy Hammond,male,2008-10-28,+19025425730,,bluecross
+121,Brittany Carter,FEMALE,1995-03-10,570-713-9848,brittany_carter@yahoo.com,bluecross
+122,Joshua Stewart,MALE,08/21/2025,N/A,joshua.stewart@gmial.com,Aetna Inc.
+123,Aaron Brown,MALE,1990-09-30,098.107.9649,aaron.brown@hotmail.com,Blue-Cross
+124,Thomas Young,Male,"June 29, 1969",7727853242,thomasyoung@outlook.com,UnitedHealth
+125,Mr. David Martin,male,02-22-91,0768362536,,Aetna
+126,Jennifer Quinn,FEMALE,"September 20, 1953",N/A,jenniferquinn@gmial.com,MEDICAID
+127,Shelly Hopkins,Female,11/19/1947,543-627-1874,shellyhopkins@outlook.com,medicaid
+128,Tyler Berg,m,"December 15, 1955",5826862703,"tyler_berg@gmail,com",Blue-Cross
+129,Michael Nelson,male,"May 13, 1977",N/A,michael.nelson at gmial.com,bluecross
+130,Lori Johnson,FEMALE,05-01-26,+10051553234,lorijohnson@hotmail.com,Cigna
+131,Jack Blankenship,Male,23-Jun-1996,441-822-2618,"jackblankenship@gmail,com",UnitedHealth
+132,Jennifer Hoffman,F,1984-05-02,N/A,jennifer_hoffman@yahoo.com,Medicaid
+133,Laurie Huerta,Female,01/19/1999,270.795.5151,"laurie_huerta@gmail,com",bluecross
+134,Marcus Byrd,male,1983-09-16,4159709962,marcus.byrd@outlook.com,Medicaid
+135,Dawn Palmer,f,08/03/1949,(034) 476-5047,dawn_palmer@gmail.com,medicaid
+136,Gary Johnson,m,30-Mar-2014,+16376604655,gary.johnson@outlook.com,Medicaid
+137,Scott Mueller,m,"November 14, 1944",4837441715,scott.mueller at yahoo.com,Self-Pay
+138,Steven Johnson,M,"July 09, 1964",N/A,stevenjohnson@gmail.com,self pay
+139,Glenn Stout,male,,,glenn_stout@yahoo.com,Medicaid
+140,Kevin Sheppard,Male,"January 25, 1996",102-312-1106,"kevin_sheppard@gmail,com",UnitedHealth
+141,Crystal Williams,Female,08-Jul-1999,373-792-7490,crystal_williams@gmail.com,
+142,Katie Miller,F,11/16/2013,931.132.5326,katie.miller@gmail.com,Medicare
+143,Leslie Guzman,F,"August 24, 1947",538-044-2101,leslie.guzman@gmial.com,Medicare
+144,Stephanie Brown,f,"November 05, 1950",N/A,stephanie_brown@gmial.com,MEDICAID
+145,Rita Wood,f,07-Dec-2009,339.205.6775,rita.wood@outlook.com,aetna
+146,Sarah Compton,female,08-03-93,+12660256265,sarah_compton@yahoo.com,unitedhealth
+147,Rick Stanley,m,01-23-73,3106724530,rick_stanley@hotmail.com,United Health
+148,Christopher Gallegos,Male,"April 12, 1987",9766270511,christopher_gallegos@hotmail.com,aetna
+149,Michelle Franklin,F,05-26-20,unknown,michellefranklin@outlook.com,United Health
+150,Linda Moreno,f,11-04-94,9710756335,,aetna
+151,Susan Orr,Female,"November 09, 1941",N/A,susan.orr@yahoo.com,medicaid
+152,David Elliott,m,"June 08, 1993",N/A,davidelliott@gmail.com,
+153,James Lee,M,1985-08-11,733.055.9782,james.lee@yahoo.com,
+154,Tina Washington,FEMALE,09-26-03,N/A,tina_washington@gmail.com,cigna
+155,James Haynes,M,"May 28, 1970",+12400615727,"james_haynes@gmail,com",United Health
+156,Justin Wheeler,m,1978-09-12,4397429250,justin_wheeler@yahoo.com,Aetnaa
+157,Sharon Tran,FEMALE,1995-12-31,N/A,sharon_tran@gmail.com,Medicare
+158,Peter Williams,male,06/01/2008,unknown,"peter.williams@gmail,com",Medicare
+159,Jennifer Potter,f,,8662813721,jennifer_potter@hotmail.com,N/A
+160,Sean Perez,Male,12/01/2013,370.033.2285,sean_perez at hotmail.com,Cigna Health
+161,Peter Santiago,M,"March 02, 1971",,peter_santiago@outlook.com,Medi-care
+162,Pamela Vasquez,female,19-Jan-2025,+13903397051,pamela_vasquez@outlook.com,Blue Cross
+163,Isabel Roach,Female,09-Apr-1967,8094485862,"isabel.roach@gmail,com",Medicare
+164,Paul Scott,M,06/17/1962,147-079-8632,paul.scott@gmail.com,
+165,James Rodriguez,MALE,"February 29, 1960",unknown,jamesrodriguez@hotmail.com,
+166,Eric Robinson,Male,1985-07-18,N/A,eric.robinson@outlook.com,Medicaid
+167,William Mathews,M,"July 30, 1950",unknown,william_mathews@gmial.com,medicaid
+168,Tonya Davis,F,"September 16, 1934",,tonya.davis@hotmail.com,medicare
+169,Matthew Maddox,M,21-Aug-1987,040-142-4731,matthewmaddox@gmial.com,Self-Pay
+170,Natasha Maldonado,female,04/25/1991,N/A,natashamaldonado@hotmail.com,United Health
+171,Nicholas Hernandez,m,1979-07-17,unknown,"nicholashernandez@gmail,com",BlueCross
+172,Sherri Mckinney,female,"October 17, 1990",(433) 700-9687,sherrimckinney@hotmail.com,Self-Pay
+173,Michelle Newton,f,12/01/1993,577-825-5882,,CIGNA
+174,Margaret Russell,female,12-19-91,4278656194,"margaret.russell@gmail,com",UHC
+175,Gary Howard,male,06/15/1947,(058) 295-8292,garyhoward@yahoo.com,None
+176,Ricky Summers MD,m,03-Jul-1966,(081) 904-8235,ricky.summers.md@hotmail.com,Blue-Cross
+177,Erika Copeland,f,04-20-91,unknown,erikacopeland@gmail.com,Aetna
+178,Steven Costa,m,02/21/2026,4364381300,steven_costa at outlook.com,medicaid
+179,Bryan Lopez,male,02-17-12,+11656094565,bryan_lopez@hotmail.com,MEDICAID
+180,Jeffrey Lawrence,m,02-11-71,707-550-4768,"jeffrey_lawrence@gmail,com",MEDICARE
+181,Jenny Matthews,female,15-Mar-2024,071-748-1131,jennymatthews@gmial.com,medicare
+182,Paul Allen,MALE,1976-04-12,(873) 961-0290,paul.allen@gmial.com,UHC
+183,Jill Shaw,female,10-07-02,unknown,jillshaw@yahoo.com,Medicaid
+184,Amanda Burke,F,"April 12, 1980",377-306-2604,amanda_burke@outlook.com,Aetnaa
+185,Gerald Vega,MALE,21-Sep-1979,N/A,geraldvega@gmial.com,Aetna Inc.
+186,Jessica Erickson,F,08/24/1978,(704) 686-1114,,Self-Pay
+187,Matthew Wells,Male,02-07-89,+12192378584,matthew_wells@gmail.com,UHC
+188,Tricia Douglas,FEMALE,05/05/1990,332.426.0508,tricia.douglas@gmail.com,MEDICAID
+189,Ashley Wade,female,02-06-96,N/A,ashley_wade@outlook.com,Aetnaa
+190,Mark Weaver,male,"September 24, 1971",,"markweaver@gmail,com",Cigna Health
+191,Charles Martinez,Male,07/17/1965,192-365-3460,charles_martinez@hotmail.com,Aetna Inc.
+192,Amanda Flores,f,"July 06, 2006",unknown,amanda.flores@gmial.com,United Health
+193,Kelly Crawford,female,1983-05-27,+16181205464,,Blue Cross
+194,Renee Stark,Female,07/27/1978,478-769-8999,renee_stark@outlook.com,BLUECROSS
+195,George Holt,male,11-29-77,(144) 449-8355,george.holt@yahoo.com,Self-Pay
+196,Keith Bailey,M,20-Feb-1978,unknown,keith.bailey@yahoo.com,MEDICAID
+197,Heather Daniels,female,03/31/1990,unknown,heather_daniels@yahoo.com,MEDICARE
+198,Jenna Love,female,06-17-76,N/A,jenna_love@yahoo.com,Medicaid
+199,Taylor Reilly,Female,"June 26, 1969",896.340.6791,taylorreilly@yahoo.com,medicaid
+200,Jasmine Wilson,Female,23-Dec-1978,(014) 188-4216,jasmine.wilson@yahoo.com,Blue Cross
+201,Stephanie Knight,female,02-02-71,446-333-9994,stephanie_knight@gmial.com,MEDICAID
+202,Hayden Young,M,1962-07-13,unknown,,MEDICARE
+203,William Nelson,m,03/05/2019,633.792.2341,william.nelson@outlook.com,unitedhealth
+204,Michael Graham,M,1963-03-31,116.772.6960,michael_graham@yahoo.com,UnitedHealth
+205,Denise Macias,F,05/21/1975,+15078967935,denise_macias at hotmail.com,Blue-Cross
+206,Angela Hood,Female,07-09-04,(355) 643-4369,,medicaid
+207,Toni Parks,F,1965-01-21,unknown,toniparks@hotmail.com,aetna
+208,Dawn Perez,female,08/02/1989,2398983065,dawnperez@gmail.com,medicaid
+209,Crystal Mann,F,1987-04-19,0418472426,crystalmann@yahoo.com,medicaid
+210,Thomas Perez,male,"March 02, 1992",3190924876,thomas_perez@yahoo.com,medicaid
+211,Cynthia Morton,F,02/15/1975,142.817.8522,cynthia_morton@gmial.com,United Health
+212,Cody Buchanan,Male,"February 18, 1997",N/A,codybuchanan@yahoo.com,medicare
+213,Dana Lynch,f,"July 11, 1963",+13721329016,dana.lynch@hotmail.com,None
+214,Dustin Rice,male,31-Aug-1983,unknown,dustin_rice@gmial.com,medicaid
+215,Christopher Hodge,m,1988-10-23,N/A,christopherhodge@yahoo.com,Cigna
+216,Katelyn Christensen,female,06-08-66,924-632-0374,katelyn.christensen at yahoo.com,BlueCross
+217,Julie Marshall,Female,1988-06-14,0321450576,julie_marshall@hotmail.com,Aetna
+218,Shelby Miller,female,02-27-63,7071553482,shelbymiller@gmail.com,UnitedHealth
+219,Ashley Garner,F,03-11-62,3850765975,ashley.garner@outlook.com,CIGNA
+220,Dominique Williams,F,2008-07-27,+18089812657,"dominique.williams@gmail,com",UnitedHealth
+221,Madison Thomas,female,02-09-59,,madisonthomas@outlook.com,medicaid
+222,Craig Jensen,Male,2011-08-04,0402369362,craig.jensen@outlook.com,MEDICAID
+223,Laura Mooney,F,1957-11-21,0471372711,laura_mooney@hotmail.com,Medicaid
+224,Robin Cooper,f,10/23/1940,(885) 582-9849,robin_cooper at yahoo.com,cigna
+225,Danielle Briggs,Female,"July 29, 1964",847-609-4412,daniellebriggs@gmail.com,cigna
+226,Ryan Robinson,M,30-Sep-2024,8856669541,,MEDICARE
+227,Marcus Fry,M,"January 20, 1960",(662) 670-5514,"marcus_fry@gmail,com",UHC
+228,Shawn Vasquez,M,"June 18, 1937",634-392-5295,shawnvasquez@hotmail.com,BLUECROSS
+229,Samuel Garcia,MALE,"September 13, 1987",,samuel_garcia@yahoo.com,Aetna Inc.
+230,Omar Hernandez,MALE,1982-02-07,007.202.4559,omar.hernandez@hotmail.com,Blue Cross
+231,Carmen Collins,f,04/08/2005,0903267149,carmen.collins@yahoo.com,self pay
+232,Russell Jones,Male,06/05/1975,(942) 817-9340,russell.jones@gmial.com,MEDICAID
+233,Gina Martin,Female,10-07-55,,gina_martin at outlook.com,CIGNA
+234,Jodi Lynn,Female,01/02/1968,unknown,"jodi_lynn@gmail,com",medicare
+235,Shaun Hernandez,male,1930-10-27,(455) 937-6618,shaunhernandez@gmail.com,medicare
+236,Eric Fletcher,m,08-Feb-1981,+16351004627,eric_fletcher@outlook.com,Cigna Health
+237,Vincent Bowers,M,11-Dec-2013,+16592024617,"vincent_bowers@gmail,com",CIGNA
+238,Felicia Williams,Female,17-Oct-1977,+17432600559,felicia_williams@yahoo.com,Medi-care
+239,April Webb,f,03/23/2026,unknown,aprilwebb@hotmail.com,MEDICARE
+240,Monique Williams,f,05/01/1992,N/A,moniquewilliams@yahoo.com,N/A
+241,Thomas Davenport,m,09-27-48,039.464.0830,thomas_davenport@gmial.com,N/A
+242,Roberto Allen,m,04-11-75,,roberto_allen@outlook.com,Blue-Cross
+243,Amber Jones,f,1977-11-29,N/A,amberjones@gmail.com,Medi-care
+244,Audrey Young,Female,1945-06-25,,audrey.young@gmial.com,aetna
+245,Justin Murphy MD,Male,,(537) 012-4244,,unitedhealth
+246,Susan Harris,Female,"March 30, 1956",unknown,susanharris@hotmail.com,United Health
+247,Robert Blackburn,male,11/07/1978,unknown,robertblackburn at gmial.com,medicare
+248,Brandon Thompson,MALE,30-Oct-1973,(911) 225-2883,brandon_thompson@yahoo.com,MEDICAID
+249,Tim Welch,male,05/14/2006,1863239791,timwelch@outlook.com,aetna
+250,Patrick Davenport DVM,m,07-04-91,unknown,patrickdavenportdvm@hotmail.com,UHC
+251,Mary Watson,female,,7121988192,marywatson@yahoo.com,Cigna
+252,Kristen Arnold,f,22-May-1983,534.864.0104,kristen_arnold@yahoo.com,Self-Pay
+253,Zachary Dominguez,Male,1973-09-01,unknown,,MEDICARE
+254,Dominique Lopez,f,01-28-04,(915) 114-5512,dominique_lopez@yahoo.com,bluecross
+255,Lauren Miller,Female,"June 07, 1941",unknown,lauren.miller@outlook.com,aetna
+256,Andrew Ellison,M,"August 21, 1975",,andrew_ellison@outlook.com,aetna
+257,Mary Adams,Female,27-Mar-1980,(901) 707-5681,mary.adams@gmial.com,None
+258,Leslie Hoffman,f,11/13/1965,,"lesliehoffman@gmail,com",UnitedHealth
+259,Angela Jackson,F,"May 13, 1998",N/A,angelajackson@yahoo.com,Medicare
+260,Cynthia Jordan,female,1978-05-22,(526) 969-4439,cynthia.jordan@gmail.com,None
+261,Caleb Fisher,male,06-Oct-1995,9342929132,"caleb.fisher@gmail,com",self pay
+262,David Wright,Male,,unknown,david_wright@gmial.com,UHC
+263,Jillian Thomas,female,"September 14, 2002",N/A,jillian_thomas@gmial.com,medicare
+264,Shannon Bates,F,"June 13, 1980",unknown,shannonbates@outlook.com,N/A
+265,Jennifer Keith,f,1975-08-06,unknown,jennifer.keith@outlook.com,cigna
+266,Melissa Hill,Female,,7372037638,melissa_hill@outlook.com,AETNA
+267,Timothy Rodriguez,m,12/19/1992,N/A,timothy_rodriguez@hotmail.com,Aetna Inc.
+268,Dana Rosario,f,12-Sep-1998,+12058695073,dana.rosario@outlook.com,N/A
+269,Nicholas Le,Male,,N/A,nicholas_le at gmail.com,medicare
+270,Danielle Williams,f,"August 07, 1971",+18573680119,danielle_williams@gmail.com,UnitedHealth
+271,Crystal Delacruz,FEMALE,,N/A,crystaldelacruz@gmail.com,United Health
+272,Alexandra Matthews,f,04-Mar-1966,unknown,alexandra.matthews@gmial.com,medicaid
+273,Todd Allen,male,,0736511893,todd_allen@yahoo.com,Blue-Cross
+274,Diamond Simmons,F,2026-04-20,2019043223,diamond.simmons@outlook.com,Blue Cross
+275,Morgan Gonzalez,f,20-Jun-1977,707.392.0135,morgan_gonzalez@gmial.com,bluecross
+276,Shirley Evans,FEMALE,02-Dec-1935,unknown,shirley.evans@gmail.com,AETNA
+277,Brooke Jones,f,12-06-54,,brooke_jones@gmail.com,cigna
+278,Jeffrey Lyons,Male,"April 13, 1973",8995729893,jeffrey_lyons@gmial.com,UnitedHealth
+279,Jeffery Carr,m,2003-05-20,(930) 364-6871,jeffery_carr@yahoo.com,Medicare
+280,Ashley Neal,female,02-11-72,8769208283,ashley_neal@outlook.com,bluecross
+281,David Williams,Male,"October 12, 1966",1588144582,david.williams@gmail.com,
+282,Andrew Henry,m,11/12/1986,(829) 716-8157,andrew.henry@yahoo.com,unitedhealth
+283,Desiree Boone,F,,001.529.1137,desireeboone@gmail.com,Medicare
+284,Brett Bowers,m,"May 29, 1951",unknown,brettbowers@hotmail.com,UHC
+285,Robin Burke,FEMALE,"May 24, 1999",122.489.0567,,medicaid
+286,Jeffrey Johnson,m,"August 21, 2002",N/A,jeffrey_johnson@outlook.com,United Health
+287,Barbara Gutierrez,Female,09/13/1967,(505) 429-6080,barbaragutierrez@gmail.com,Cigna Health
+288,Anthony Clark,M,03-Jun-1972,+17950982210,anthony_clark@outlook.com,MEDICAID
+289,Amber Martinez,f,23-Aug-1960,880-442-8773,amber.martinez@gmail.com,AETNA
+290,Jamie Gallagher,f,05-16-70,unknown,jamie.gallagher@hotmail.com,Self-Pay
+291,Caitlin Sanchez,Female,,631.441.7064,caitlin_sanchez@hotmail.com,None
+292,Mark Moore,m,11/29/1972,6355824301,,Medicare
+293,Elizabeth Conner,FEMALE,2003-08-12,unknown,elizabethconner@yahoo.com,CIGNA
+294,Desiree Swanson,FEMALE,"November 17, 1986",504-043-3335,desireeswanson@gmail.com,unitedhealth
+295,Kelsey Matthews,female,,unknown,kelsey_matthews@outlook.com,cigna
+296,Christina Watkins,f,1988-10-16,N/A,christina_watkins@outlook.com,Aetnaa
+297,Vernon Esparza,m,1932-08-08,(880) 023-0091,vernon_esparza@gmial.com,Aetnaa
+298,Jennifer Dunn,female,2019-07-30,+17744916093,jenniferdunn@gmial.com,Medicare
+299,Leonard Reed,male,01/27/1992,,"leonard_reed@gmail,com",Medi-care
+300,Billy Munoz,male,22-Jun-2000,1843368750,billy_munoz@yahoo.com,AETNA
+301,Peter Russell,MALE,1996-03-18,982-137-4556,peter.russell@yahoo.com,CIGNA
+302,David Johnson,m,"June 16, 1994",unknown,davidjohnson@gmail.com,self pay
+303,Dr. Kelly Davis,F,06-28-08,+13083566910,dr.kellydavis@gmail.com,Cigna
+304,Michael Jones,male,"May 29, 1966",unknown,michael.jones@hotmail.com,Aetna Inc.
+305,Mark Washington,m,11/25/1991,4401348087,"markwashington@gmail,com",None
+306,Grace Young,f,05-Nov-1977,(359) 101-5709,,None
+307,Jordan Kaiser,M,26-Oct-1989,2074926999,jordan.kaiser@hotmail.com,Cigna
+308,Jason Weber,MALE,1995-06-25,9718428596,"jasonweber@gmail,com",Medicare
+309,Keith Thomas,Male,10-03-47,unknown,"keith_thomas@gmail,com",cigna
+310,Paula Jordan,female,02-08-63,+18726176072,paula_jordan@hotmail.com,Aetna Inc.
+311,Eric Hahn,male,2019-07-25,+15953828040,eric.hahn@hotmail.com,CIGNA
+312,Toni Clay,Female,"February 25, 2021",650-826-9582,,bluecross
+313,Derek Bowers,MALE,"August 22, 1960",+16130876123,derek.bowers@outlook.com,Medicare
+314,Emily Rogers,female,1992-01-11,(682) 394-8400,emilyrogers@gmail.com,BLUECROSS
+315,Christopher Goodwin,male,2013-12-11,+19661016831,christopher.goodwin@gmail.com,None
+316,Corey Salazar,M,10/03/1960,unknown,coreysalazar@yahoo.com,
+317,Patricia Roy,Female,10/26/1977,,patriciaroy@outlook.com,self pay
+318,Shelby Avery,f,02-23-76,344.077.7946,shelbyavery@gmail.com,AETNA
+319,Michelle Cole,f,20-Aug-1965,+19250817760,michellecole@gmial.com,Blue Cross
+320,Keith Randolph Jr.,Male,2007-08-11,N/A,keith.randolph.jr.@hotmail.com,Blue-Cross
+321,Ernest Espinoza,M,2013-09-09,178.170.3211,ernest.espinoza@yahoo.com,Aetna
+322,April Rodriguez,f,11-Mar-1950,277-895-6133,april.rodriguez@yahoo.com,United Health
+323,Steven Gardner,male,02-Dec-2009,,steven.gardner@gmail.com,unitedhealth
+324,Kevin Barber,male,11-Jan-2006,unknown,,Blue-Cross
+325,Daniel Wright,male,10/15/2001,N/A,daniel_wright@outlook.com,UHC
+326,Shawn Shannon,M,01-15-40,+18629857973,shawn.shannon@gmail.com,AETNA
+327,Sharon Hall,female,"August 31, 1971",N/A,sharon.hall@gmial.com,BlueCross
+328,Kevin Ball,Male,"March 30, 1962",+17067368205,kevinball@yahoo.com,Cigna
+329,James Thomas,MALE,07-Aug-1978,,"james.thomas@gmail,com",Cigna Health
+330,Carolyn Walker,female,08-22-93,+16505871469,carolyn_walker@gmail.com,self pay
+331,Benjamin Curtis,M,16-Apr-1969,596-790-8984,benjamin_curtis@yahoo.com,Cigna
+332,Marcus Weaver,Male,2013-06-17,5093869484,marcusweaver@gmail.com,Medi-care
+333,Edward Jacobs,Male,2003-04-20,,,MEDICAID
+334,Lisa Spencer,FEMALE,06/20/1967,788-707-1523,lisa.spencer@hotmail.com,cigna
+335,James Myers,male,2008-12-09,9746191779,james.myers@outlook.com,Medicaid
+336,James Hernandez,Male,01-Dec-1984,,james_hernandez@outlook.com,medicare
+337,Thomas Wagner,MALE,,937-085-8062,"thomas.wagner at gmail,com",Medicaid
+338,Ricky Wood,Male,1992-04-28,695-790-0124,ricky.wood@gmail.com,aetna
+339,Casey Francis,female,09-19-20,(867) 963-2594,casey.francis@outlook.com,None
+340,Danielle Lynn,Female,07-27-94,unknown,danielle.lynn@yahoo.com,Medi-care
+341,George Mayo,Male,"August 19, 1997",N/A,georgemayo@gmial.com,Self-Pay
+342,Jacob Walker,MALE,10-17-77,+15078468509,jacob_walker@hotmail.com,medicare
+343,John Frazier,male,"May 09, 1979",(491) 891-1797,"john.frazier@gmail,com",UnitedHealth
+344,Curtis Whitaker,M,08-25-73,+10153641547,curtis.whitaker@gmail.com,medicare
+345,Ronald Harris,MALE,"April 12, 1995",367-813-6750,ronald.harris@hotmail.com,BlueCross
+346,Lisa Cisneros,FEMALE,04/08/1971,,lisa.cisneros@yahoo.com,cigna
+347,Sean Lang,MALE,11-16-12,+12769819878,sean_lang@outlook.com,AETNA
+348,Morgan Anderson,F,2018-07-23,N/A,,bluecross
+349,Thomas Parsons,M,09/13/2025,unknown,"thomasparsons@gmail,com",Medicare
+350,Jordan Bird,m,"February 15, 1991",unknown,jordan.bird@gmail.com,cigna
+351,Tracy Burnett,FEMALE,1997-03-18,unknown,tracyburnett@gmial.com,unitedhealth
+352,Bonnie Wiley,FEMALE,1965-12-23,,,bluecross
+353,Ronald Lloyd,male,"February 01, 1994",557-083-6821,ronaldlloyd@gmail.com,cigna
+354,Diane Meyer,female,1975-11-30,unknown,dianemeyer@outlook.com,Aetnaa
+355,Carlos Singleton,M,10/04/1964,unknown,carlos_singleton@gmial.com,UnitedHealth
+356,Charles Randall,M,1995-06-10,unknown,charlesrandall@gmail.com,Blue-Cross
+357,Juan Cooper,male,04/06/1976,1722577545,juan.cooper@gmial.com,MEDICAID
+358,Derek Taylor,M,11/24/1960,(291) 876-8316,derek_taylor@gmial.com,MEDICAID
+359,Sean Higgins,male,11/16/2005,,seanhiggins@yahoo.com,Medi-care
+360,Matthew Thompson,male,1981-06-24,399.205.2229,matthewthompson@outlook.com,CIGNA
+361,Susan Lewis,f,23-Jul-1995,N/A,"susan.lewis at gmail,com",Aetna
+362,Heidi Brandt,f,29-Jan-2005,unknown,heidi.brandt@yahoo.com,CIGNA
+363,Alejandro Cook,MALE,29-Oct-2011,127-997-0292,alejandrocook@gmail.com,medicaid
+364,Christopher Rivera,M,15-Mar-2005,375-298-8322,christopher_rivera@yahoo.com,medicaid
+365,Megan Stanton,f,08/20/1979,(832) 004-8797,meganstanton@outlook.com,BlueCross
+366,Jonathan Carroll,Male,10/02/2013,523-860-0304,jonathan_carroll at yahoo.com,Aetna Inc.
+367,David Hughes Jr.,MALE,07-05-93,523.910.2929,david.hughes.jr.@outlook.com,BLUECROSS
+368,Matthew Davis,Male,1965-08-15,309.309.6713,matthew.davis@gmial.com,Aetnaa
+369,Jonathan Franklin,m,04-15-73,221.321.7672,jonathanfranklin@gmail.com,medicaid
+370,Larry Reese,Male,"October 01, 1991",612-201-9072,larry.reese@hotmail.com,Medicaid
+371,Mary Schaefer,female,06-30-48,304.936.6538,maryschaefer@yahoo.com,Medi-care
+372,Christopher Curtis,Male,"May 30, 1944",421-140-8682,christopher_curtis@hotmail.com,Self-Pay
+373,Scott Ray,M,30-Jun-1981,+14620935561,scottray@gmail.com,Cigna
+374,Nancy Smith,f,2026-04-06,(297) 013-7124,nancy.smith@outlook.com,UnitedHealth
+375,Timothy Dunn,M,05/14/1964,3041202706,timothy.dunn@gmail.com,Self-Pay
+376,Lucas Mendoza,Male,02/22/2026,990.716.6906,lucas_mendoza@gmail.com,MEDICAID
+377,Cameron Campbell,M,01-13-52,+12034030109,cameron.campbell@gmial.com,MEDICARE
+378,Susan Frye,Female,"August 01, 1960",,susan_frye@yahoo.com,Blue Cross
+379,Patricia Hayes,FEMALE,1945-09-18,N/A,patriciahayes@gmail.com,MEDICARE
+380,Ashley Copeland,F,1975-08-30,+11080181030,ashley.copeland@hotmail.com,Medicaid
+381,Norman Gutierrez,MALE,12-26-88,N/A,normangutierrez@outlook.com,Cigna Health
+382,Monica Diaz,FEMALE,11-05-90,+11507138067,monicadiaz@hotmail.com,MEDICAID
+383,Anthony Marquez,MALE,1992-05-30,584.743.6213,anthony.marquez@yahoo.com,Cigna
+384,Keith White,Male,04-29-62,+19470318053,keith.white@outlook.com,Cigna
+385,Dr. Paula Lawson MD,F,06-02-67,(621) 591-8327,"dr..paula.lawson.md@gmail,com",United Health
+386,Anthony Adams,MALE,03/04/1979,+15901107977,anthonyadams@gmail.com,medicaid
+387,David Smith,M,"February 18, 1996",819.490.5315,,United Health
+388,Amanda Bishop,female,10/31/1930,769.873.1379,amandabishop@outlook.com,N/A
+389,Barbara Perry,Female,,1237407794,barbaraperry@yahoo.com,Blue-Cross
+390,Sandra Gill,F,10/20/2012,9949919701,sandra.gill@gmial.com,CIGNA
+391,Susan Martin,F,09/28/1991,708-782-1160,,Blue-Cross
+392,Mary Hopkins,f,1962-10-18,unknown,mary.hopkins@gmail.com,United Health
+393,Angela Wallace,F,1997-07-30,480.186.4482,angelawallace@gmial.com,bluecross
+394,Bryan Arroyo,Male,"December 29, 1973",+19785708200,bryanarroyo@outlook.com,UnitedHealth
+395,Amber Wells,female,05-01-62,+16914961128,amber.wells@gmail.com,medicaid
+396,Michael Garza,m,"January 11, 2026",(827) 697-0409,"michael.garza@gmail,com",Self-Pay
+397,Michelle Green,FEMALE,"July 22, 1984",unknown,michelle_green@gmial.com,AETNA
+398,Gary Bennett,Male,1983-05-09,240.964.9668,gary.bennett@yahoo.com,Aetna Inc.
+399,Dennis Carr,M,12/18/1989,421-702-8516,dennis.carr@gmial.com,Medi-care
+400,William Kelly,m,"April 28, 1975",820.893.4868,william_kelly@gmial.com,N/A
+401,Crystal Williams,Female,"June 18, 1968",728.799.1609,crystalwilliams@yahoo.com,AETNA
+402,Brandon Jones,m,1979-06-06,(923) 613-3760,brandon_jones@gmail.com,None
+403,Veronica Williams,f,06/23/1989,N/A,veronicawilliams@gmial.com,United Health
+404,Luis Patterson,Male,08-12-69,+10966177182,luis.patterson@gmail.com,N/A
+405,Linda Berry,FEMALE,05-21-81,N/A,linda.berry@outlook.com,medicare
+406,Zachary Cobb,MALE,18-Jun-1986,648.698.9396,"zachary_cobb at gmail,com",self pay
+407,Kirsten Collins,F,2008-01-16,5594501192,kirsten_collins@gmial.com,Medicaid
+408,Michael Brown,M,02/03/2013,unknown,"michael.brown@gmail,com",None
+409,Ray Aguirre,male,,6218945590,rayaguirre@hotmail.com,Medicaid
+410,Adam Johnson,Male,"November 24, 1975",+19420466489,adam_johnson@gmial.com,MEDICAID
+411,Kathleen Williams,FEMALE,18-Apr-1983,unknown,,United Health
+412,Troy Tate,male,"July 21, 2011",062-354-6622,troytate@outlook.com,self pay
+413,Gabrielle Roberts,Female,"December 03, 1968",N/A,"gabrielleroberts@gmail,com",Cigna
+414,Catherine Gill,FEMALE,1954-02-27,4625916011,catherine.gill@yahoo.com,UHC
+415,Michelle Garcia,Female,01/26/1993,,michelle_garcia@outlook.com,UnitedHealth
+416,Valerie Gordon,FEMALE,"November 28, 2015",+10080179867,valerie_gordon@gmial.com,medicare
+417,William Anderson,MALE,1996-03-02,+15704726426,williamanderson@gmail.com,medicare
+418,Nicholas Calhoun,male,14-Feb-1964,3753659680,nicholascalhoun@hotmail.com,Blue-Cross
+419,Gregory Fuentes,M,"August 04, 1971",N/A,gregory_fuentes@hotmail.com,MEDICAID
+420,Veronica Adams,f,20-Dec-1999,+15475231123,veronicaadams@yahoo.com,medicare
+421,Michelle West,Female,02/05/1951,+17633427203,michelle_west@outlook.com,
+422,Kristen Gray,female,05-20-55,080.196.3045,kristengray@yahoo.com,medicare
+423,Cory Hughes,MALE,19-Feb-1996,unknown,coryhughes@gmail.com,Medi-care
+424,Michelle Sanders,f,02-07-96,+11652444544,michellesanders@hotmail.com,bluecross
+425,Samantha Clark,Female,"April 21, 1993",N/A,samanthaclark@gmail.com,BlueCross
+426,Joyce Shaw,Female,,N/A,joyce.shaw@hotmail.com,UnitedHealth
+427,Emily Riley MD,female,06-May-1962,246.301.9864,emily.riley.md@gmail.com,United Health
+428,Brandi Harris,f,"October 05, 1972",unknown,brandi_harris at gmail.com,Aetnaa
+429,Ruth Acevedo,F,1964-06-05,,ruth_acevedo@outlook.com,Medicaid
+430,Victoria Holmes,FEMALE,11/06/1967,(221) 010-2320,victoria.holmes@yahoo.com,Blue-Cross
+431,Melissa Cruz,Female,"February 01, 1947",unknown,melissa_cruz@gmail.com,Aetnaa
+432,Chelsey Reyes,f,12/24/2002,N/A,"chelsey_reyes@gmail,com",MEDICARE
+433,Nicole Chase,female,21-Oct-1973,unknown,nicole.chase@gmial.com,UnitedHealth
+434,Aaron Roth,male,,(715) 006-6664,aaron.roth@yahoo.com,unitedhealth
+435,Adam Holland,Male,10/14/2007,unknown,adam.holland@hotmail.com,Medicaid
+436,Luke Williams,male,"August 14, 1983",N/A,lukewilliams@yahoo.com,CIGNA
+437,Jennifer Price,FEMALE,03-26-73,+18688891787,jennifer_price@yahoo.com,None
+438,Angel Johnson,f,30-Dec-1983,197-609-3201,angel.johnson@hotmail.com,MEDICAID
+439,Stanley Gallagher,Male,1993-02-06,unknown,stanleygallagher@gmial.com,Cigna
+440,Todd Bowers,M,"May 09, 1989",unknown,toddbowers@hotmail.com,
+441,Rachel Davis,FEMALE,19-Aug-1954,962-642-2297,rachel_davis at hotmail.com,Blue Cross
+442,Laurie Cole,F,01/20/1989,185.457.0568,laurie_cole@hotmail.com,MEDICARE
+443,Sarah Thomas,f,"December 21, 1946",001.635.6407,sarah.thomas@gmial.com,Aetna Inc.
+444,Samantha Ramirez,Female,09-18-65,,samantharamirez@outlook.com,Medi-care
+445,William Gordon,Male,07/17/1972,N/A,william.gordon@gmail.com,United Health
+446,Jason Price,MALE,10-19-04,(058) 011-9509,"jason_price@gmail,com",Medicare
+447,Julie Aguirre,FEMALE,04/23/1963,105.370.9230,julie.aguirre@gmial.com,medicare
+448,Andrea Jordan,female,11-03-90,4189485432,andrea_jordan@yahoo.com,Cigna Health
+449,Kelly Gutierrez,FEMALE,06-Apr-2005,unknown,"kellygutierrez@gmail,com",BLUECROSS
+450,Christina Collins DDS,FEMALE,1971-08-18,502.589.6321,christinacollinsdds@outlook.com,Aetna Inc.
+451,Edward Arellano,male,"April 22, 2009",+13526806486,edward.arellano@gmail.com,UnitedHealth
+452,Jeffrey Lee,M,02/07/1997,,,UHC
+453,Wanda Davies,FEMALE,11-24-81,842-536-4628,"wandadavies@gmail,com",MEDICARE
+454,Geoffrey Griffin,MALE,1937-04-28,unknown,geoffrey.griffin at yahoo.com,medicaid
+455,Nicholas Smith,M,"January 27, 1995",1074091311,nicholas.smith@yahoo.com,MEDICAID
+456,Mr. Jordan Hughes DDS,Male,08/03/1991,N/A,mr.jordanhughesdds@hotmail.com,
+457,Tamara Adams,female,"May 11, 1967",+12275950026,tamara.adams@gmial.com,UHC
+458,Michael Williams,MALE,"April 25, 2006",259-479-5074,michaelwilliams@yahoo.com,Medicaid
+459,Ruben Garcia,m,05/30/1973,,"rubengarcia@gmail,com",BlueCross
+460,Cheryl Anderson,Female,1957-01-28,N/A,,Blue Cross
+461,Alexandria Vaughn,FEMALE,09/11/1987,+12036089411,alexandria.vaughn@gmail.com,Medicaid
+462,Lori Browning,Female,02/08/1961,N/A,loribrowning@gmail.com,CIGNA
+463,Benjamin Brown,male,,0696801867,benjamin.brown@hotmail.com,Blue-Cross
+464,Amanda Dominguez,FEMALE,06/05/1996,,"amanda.dominguez@gmail,com",AETNA
+465,Karen Adams,F,07/13/1985,+14495300677,"karen.adams@gmail,com",
+466,Ryan Moore,M,04/19/1989,501.736.5426,ryanmoore@hotmail.com,United Health
+467,Brian Medina,M,08/03/1983,,brian.medina@outlook.com,cigna
+468,Amy Lopez,f,04/21/1978,(511) 009-0605,amylopez@gmail.com,Medicare
+469,Mandy Haley,Female,"April 25, 1970",(021) 166-7329,mandy_haley@yahoo.com,Aetna
+470,Douglas Gregory,male,,,,medicaid
+471,Tammy Bryant,f,24-Nov-2025,129.964.2603,tammybryant@hotmail.com,Medi-care
+472,David Lambert,m,04/12/1983,558.214.7709,david.lambert at gmail.com,Cigna
+473,Terry Wilson,M,11-19-11,(023) 621-9215,terry_wilson@gmail.com,BLUECROSS
+474,Joseph Martinez,MALE,10-Nov-1986,161-186-3855,josephmartinez@gmail.com,BlueCross
+475,Angela Chapman,FEMALE,,216-880-0537,angelachapman@yahoo.com,Aetna
+476,Rhonda Munoz,female,02/18/1962,928-972-8454,rhonda.munoz at gmail.com,Medi-care
+477,Matthew Cowan,MALE,02-19-82,0028394823,matthew_cowan@gmail.com,Medicare
+478,Theresa Brown,Female,05/08/1976,4328116599,theresa_brown@outlook.com,Medicaid
+479,Michael Nunez,M,02/21/1966,0423227752,,Medicare
+480,Ashley Watson,f,28-Jan-1957,(165) 064-6300,ashley.watson@gmail.com,UHC
+481,Rebecca Hall,F,,+16919832102,rebeccahall@gmail.com,CIGNA
+482,Brandon Fleming PhD,M,03/08/1980,,brandonflemingphd@gmail.com,AETNA
+483,Angela Evans DVM,FEMALE,01-26-81,N/A,angela_evans_dvm@gmial.com,
+484,Brittany Miller,FEMALE,1992-01-31,0805685667,brittany.miller@yahoo.com,Medicare
+485,Sherri Williams,female,12/10/1996,9865504944,"sherriwilliams@gmail,com",MEDICARE
+486,Andrew Sanford,M,27-Sep-2025,3396504962,andrewsanford at yahoo.com,UHC
+487,Carl Jackson,MALE,2002-11-21,(424) 362-5854,"carljackson@gmail,com",unitedhealth
+488,Brian Robertson,M,"November 01, 2016",+19196234199,brianrobertson@outlook.com,
+489,Dennis Harris,MALE,"January 08, 1956",N/A,dennis.harris@gmial.com,bluecross
+490,Tiffany Johnson,Female,11-17-77,876.054.5769,tiffanyjohnson@yahoo.com,Aetna Inc.
+491,Kathryn Flynn,FEMALE,1984-01-04,(353) 659-7466,kathryn_flynn@outlook.com,Blue Cross
+492,Kristopher Shaw,M,01-31-96,N/A,kristopher.shaw@gmial.com,MEDICARE
+493,Ryan Montgomery,m,"October 13, 1980",N/A,"ryanmontgomery@gmail,com",medicaid
+494,Christopher Castaneda,MALE,1998-03-29,unknown,christophercastaneda@outlook.com,BLUECROSS
+495,Michael Baker,Male,07-Dec-1977,unknown,michaelbaker@yahoo.com,Medi-care
+496,Judith Garcia,f,06-24-77,N/A,,self pay
+497,Tara Campbell,female,08-18-98,268-744-7017,taracampbell at outlook.com,medicaid
+498,Traci Kane,f,,(237) 772-9665,traci.kane@hotmail.com,Blue Cross
+499,Chloe Smith,FEMALE,"April 03, 1962",unknown,chloe_smith@gmial.com,medicare
+500,Christian Gates,male,01/05/1983,unknown,christiangates@gmial.com,Aetna
+501,Mr. Caleb Sellers,M,1997-06-28,unknown,mr..caleb.sellers@hotmail.com,cigna
+502,James Knox,Male,01-18-89,735.259.5332,james.knox@gmail.com,bluecross
+503,Mark Townsend,M,18-Jan-2002,899.204.5735,mark_townsend@yahoo.com,Cigna
+504,Cristina Simmons,F,07-Mar-1983,unknown,cristina_simmons@gmail.com,MEDICAID
+505,Barbara Wagner,FEMALE,18-Jul-1965,+11071261583,barbarawagner@gmail.com,
+506,Kristin Castro,FEMALE,23-Dec-1981,484.673.5742,kristin.castro@yahoo.com,self pay
+507,William Brandt,m,"February 08, 1934",N/A,"william.brandt@gmail,com",medicaid
+508,Mary Jennings,f,1973-03-12,+10629535063,"mary_jennings at gmail,com",Medicare
+509,Mark Bowen,Male,10-15-76,046-741-3075,"mark_bowen at gmail,com",Medicaid
+510,Justin Torres,m,1999-12-13,+10136260846,justintorres@outlook.com,bluecross
+511,Ronald Wells,Male,"January 17, 1986",470.554.9121,ronald_wells at outlook.com,Medicaid
+512,Jessica Le,FEMALE,04-Jun-1997,564.091.9693,"jessica_le@gmail,com",Cigna Health
+513,Joanne Crawford,F,11-24-24,(204) 262-0197,joanne_crawford@hotmail.com,unitedhealth
+514,Monica Davis,FEMALE,"January 07, 1962",369.678.9760,monica.davis@yahoo.com,Cigna
+515,Kelly Lewis,female,06-08-92,unknown,kellylewis@yahoo.com,AETNA
+516,Tracey Nichols,f,"July 16, 1997",339-431-9165,"tracey.nichols@gmail,com",BLUECROSS
+517,Andre Hunt,Male,05/14/1977,unknown,"andre_hunt@gmail,com",bluecross
+518,Denise Campbell,female,06-12-71,,"denise_campbell@gmail,com",
+519,Rebecca Mitchell,female,"December 01, 1987",(687) 644-8676,,self pay
+520,Jerome Cole,MALE,06-22-82,6560450063,jerome.cole@yahoo.com,United Health
+521,Melissa Harrison,F,05-Jan-1967,N/A,melissa_harrison@yahoo.com,Self-Pay
+522,Michael Walker,M,1989-05-31,702.551.2827,michael_walker@hotmail.com,medicaid
+523,Christine Evans,f,11/19/1974,898.959.6546,christine.evans@hotmail.com,Blue-Cross
+524,David Compton,male,24-Nov-2014,,david_compton@hotmail.com,CIGNA
+525,Shelly Mcmahon,female,09/11/2005,(149) 169-9939,shelly.mcmahon@yahoo.com,UHC
+526,Michele Hodge,f,"November 17, 1968",(394) 640-8822,michele_hodge@yahoo.com,MEDICARE
+527,Kevin Mason,M,"December 03, 2006",N/A,kevin.mason@outlook.com,Aetna
+528,Dr. Jeremy Brown Jr.,m,1977-07-14,N/A,dr..jeremy.brown.jr.@outlook.com,medicare
+529,Paula Johnson,Female,11/10/1983,964-612-9390,paula.johnson@gmail.com,Medicare
+530,Charles Mclaughlin,m,"January 24, 1989",unknown,charles.mclaughlin@hotmail.com,unitedhealth
+531,Lori Franco,F,03/31/1998,993.145.8434,lori_franco@gmial.com,UHC
+532,James Walker,male,"August 14, 1963",+15034236220,jameswalker@gmial.com,MEDICAID
+533,Chloe Ellis,FEMALE,"October 11, 1946",unknown,chloeellis@gmial.com,MEDICARE
+534,Amanda Moody,Female,1974-10-26,6902177417,amanda_moody@outlook.com,Medicaid
+535,Wendy Turner,Female,08/20/1974,N/A,wendy_turner@yahoo.com,cigna
+536,Jerry Rogers,MALE,05-28-95,829-302-0256,jerryrogers@yahoo.com,Blue-Cross
+537,Brian Harris,MALE,08/11/2004,(346) 771-1675,brian.harris@yahoo.com,Medicare
+538,Adam Chase,MALE,07-15-82,(553) 024-5301,"adamchase@gmail,com",MEDICAID
+539,Carrie Hall,F,26-Jan-2001,0342028471,carrie_hall@gmail.com,Blue Cross
+540,Rebecca Pacheco,Female,2017-02-25,unknown,,medicaid
+541,Paula Garcia,FEMALE,01/17/1965,6199240658,paulagarcia@hotmail.com,
+542,Shane Alexander,M,08-19-64,(122) 590-9566,shane_alexander@hotmail.com,Aetnaa
+543,Diane Scott,F,1998-12-31,N/A,diane_scott@gmail.com,Self-Pay
+544,Judith Palmer,F,03/17/1977,(901) 707-4039,judithpalmer@hotmail.com,self pay
+545,Ashley Bonilla,F,1960-10-09,+15171222764,ashley_bonilla@outlook.com,unitedhealth
+546,Justin White,MALE,02-05-77,+12162654963,justin.white@gmial.com,Medi-care
+547,Patrick Smith,m,2004-12-12,470.488.7899,patrick_smith@yahoo.com,Medicare
+548,Alexandra Marshall,FEMALE,1986-02-03,685-195-3774,alexandramarshall@hotmail.com,Blue-Cross
+549,Steven Sanders,male,"February 10, 1955",unknown,stevensanders@hotmail.com,BlueCross
+550,Latoya Smith,FEMALE,1977-02-14,1292059229,"latoya.smith@gmail,com",Cigna Health
+551,Andrea Glass,Female,1971-02-03,unknown,andreaglass@yahoo.com,Medi-care
+552,Christopher Dean,Male,"January 07, 1975",615.498.0851,christopher.dean@outlook.com,CIGNA
+553,Misty Walker,F,29-Mar-1999,832.112.2121,misty.walker@hotmail.com,Aetnaa
+554,Edward Bates,MALE,12-Aug-1994,(686) 876-4019,"edward.bates at gmail,com",Self-Pay
+555,Gabriel Hawkins,m,1974-08-23,200-629-8778,gabriel_hawkins@outlook.com,cigna
+556,Sandra Meyer,F,"March 30, 1965",unknown,"sandra.meyer@gmail,com",BLUECROSS
+557,Timothy Stokes,m,"July 06, 1960",unknown,timothy.stokes@outlook.com,AETNA
+558,Brian Oconnor,MALE,1999-06-27,unknown,"brian.oconnor@gmail,com",Blue Cross
+559,Candace Hale,F,07/08/1973,unknown,candace.hale@gmial.com,Medicaid
+560,Paul Ryan,m,1957-12-29,,"paulryan@gmail,com",Blue-Cross
+561,Jennifer Salas,female,10/28/2000,243-838-0582,jennifersalas@outlook.com,MEDICAID
+562,Ryan Gilbert,Male,25-Jan-1952,unknown,ryangilbert@gmail.com,cigna
+563,Kathryn Orozco,female,1949-05-13,unknown,kathryn.orozco@gmail.com,
+564,Juan Sanford,MALE,03-02-31,282-339-2188,juan_sanford@yahoo.com,N/A
+565,Courtney Hurst,Female,04/08/1977,(750) 677-6106,courtney_hurst@gmial.com,Medi-care
+566,Miranda Petersen,FEMALE,10-May-1977,+11431927976,mirandapetersen@hotmail.com,MEDICARE
+567,Thomas Neal,male,02/06/1965,838.457.2026,thomas_neal@outlook.com,
+568,Melissa Short,FEMALE,1966-02-17,9125734989,melissashort@yahoo.com,UnitedHealth
+569,Tristan Cooper,male,11-19-58,074.299.0747,tristancooper@gmial.com,cigna
+570,Luis Henderson,m,07-09-66,N/A,,bluecross
+571,Kathleen Hansen,f,08/21/1983,(839) 841-6734,kathleenhansen@hotmail.com,unitedhealth
+572,Kelly Soto,Female,1956-08-30,816-498-0445,kelly_soto@gmial.com,BlueCross
+573,Larry Bates,m,2003-05-23,(102) 627-0664,larrybates@yahoo.com,N/A
+574,Stephanie Smith,FEMALE,01-03-81,unknown,"stephanie_smith@gmail,com",Medicaid
+575,Regina Rivera,F,"October 24, 1949",N/A,,medicare
+576,Tyler Kramer,m,"July 17, 2007",056.619.9530,tyler.kramer@yahoo.com,Blue-Cross
+577,Travis Hughes,male,1995-08-12,3784679087,,CIGNA
+578,Thomas Valdez,male,1968-07-14,N/A,thomasvaldez@gmial.com,MEDICARE
+579,Tracy Anderson,FEMALE,1974-04-16,(568) 652-4062,,Cigna Health
+580,Beth Morris,F,10-25-98,unknown,beth.morris@gmial.com,Medi-care
+581,Cindy Reid,Female,"April 02, 1990",N/A,"cindy.reid@gmail,com",bluecross
+582,Jessica Jackson,female,2004-10-17,,jessica_jackson@yahoo.com,Medicaid
+583,Robert Ferguson,male,1962-05-31,2455312900,robert.ferguson@outlook.com,Medicaid
+584,Jennifer Barrett,Female,11/13/1986,+12772648839,jennifer.barrett@yahoo.com,CIGNA
+585,Erica Leonard,F,1946-07-08,N/A,"erica_leonard at gmail,com",Blue Cross
+586,Lucas West,MALE,09-25-79,054-914-7744,,
+587,Phillip Fowler,m,01/31/1986,(841) 715-9497,phillipfowler@hotmail.com,UHC
+588,Donna Valenzuela,FEMALE,"October 31, 1987",(788) 033-1836,donnavalenzuela@gmial.com,MEDICARE
+589,Richard Barker,Male,01/25/1986,unknown,"richard.barker@gmail,com",bluecross
+590,Karen Alvarez,F,11-24-78,N/A,karen.alvarez@outlook.com,AETNA
+591,Daniel Murphy,MALE,,N/A,"daniel.murphy@gmail,com",MEDICAID
+592,Jonathan Moss,MALE,"July 11, 1988",6914336299,jonathanmoss@hotmail.com,Cigna Health
+593,Stephen Soto,m,18-Jun-1988,+19999001089,stephensoto@hotmail.com,Medi-care
+594,Karen Ray,F,"May 23, 1980",,karen_ray@yahoo.com,MEDICAID
+595,David Velazquez,m,07/18/1960,+18968442464,david.velazquez@gmial.com,MEDICARE
+596,Jose Black,MALE,09-07-09,(285) 759-5828,jose.black@gmial.com,Blue Cross
+597,Ryan Williams,Male,1972-06-10,7891248839,ryanwilliams@yahoo.com,MEDICAID
+598,Jesse Miller,male,07/10/1998,N/A,"jessemiller at gmail,com",UnitedHealth
+599,William Garcia Jr.,Male,07/25/1970,8568119397,"william.garcia.jr.@gmail,com",cigna
+600,Angela Landry,Female,05-07-91,(992) 177-9055,angela_landry at yahoo.com,BlueCross
+601,Shannon Middleton,f,05-Oct-2025,+15880705326,shannonmiddleton@yahoo.com,Aetna
+602,Patrick Martinez,MALE,1973-09-19,3829742551,patrick.martinez@yahoo.com,Aetnaa
+603,Jeffery Berry,M,"June 18, 1974",(104) 502-4373,jeffery_berry@yahoo.com,
+604,Taylor Cantu,m,,,taylor_cantu@outlook.com,UHC
+605,Kiara Harris,Female,07/24/1994,+13589693353,kiara_harris@hotmail.com,unitedhealth
+606,Amy Smith,F,03-09-08,154-731-5663,amysmith@yahoo.com,MEDICAID
+607,Laura Kelly,female,02-25-66,369-028-3772,laura.kelly@outlook.com,BlueCross
+608,Scott Stephens,male,03-22-64,unknown,scottstephens@gmial.com,AETNA
+609,Michael Jones,MALE,1999-06-22,3584640510,"michaeljones@gmail,com",MEDICAID
+610,Kristina Smith,Female,1992-05-30,+12763628144,kristina_smith@yahoo.com,medicaid
+611,Jesse Rice,male,06/09/1983,N/A,jesserice@yahoo.com,medicaid
+612,Michael Smith,Male,10-Aug-1936,+14987455135,michael.smith@hotmail.com,N/A
+613,Stephanie Taylor,f,"December 23, 1970",3068811640,stephanie_taylor@outlook.com,N/A
+614,Theresa Garza,Female,"May 01, 2000",unknown,"theresa_garza@gmail,com",Cigna Health
+615,Jerry Calderon,male,01/10/1975,091.538.6028,,Aetna
+616,Brandi Baker,FEMALE,27-Sep-2008,2319057720,brandi_baker@hotmail.com,Cigna Health
+617,Diana Smith,F,01/04/1967,,diana_smith@yahoo.com,Aetnaa
+618,Johnny Vargas,m,10-Apr-1948,,"johnny_vargas@gmail,com",aetna
+619,Brett Lewis,M,05-Jun-1948,109-794-1224,brett.lewis@outlook.com,United Health
+620,Julie Matthews,F,,N/A,juliematthews@hotmail.com,Blue Cross
+621,Adrian Collier,MALE,"July 04, 1993",189-003-4686,adriancollier@hotmail.com,cigna
+622,Jane Williams,f,11-25-07,,janewilliams@yahoo.com,
+623,Kimberly West,Female,02-16-10,095-366-2195,"kimberly_west@gmail,com",Medicaid
+624,Tyler Silva,M,2025-12-09,(950) 017-3259,"tylersilva@gmail,com",Blue Cross
+625,Mrs. Julia Gilbert,F,19-Nov-1967,+12211386908,mrs..julia.gilbert at gmail.com,Blue Cross
+626,Angela Price,Female,09/01/1983,N/A,angela.price@gmail.com,Aetnaa
+627,Tracey Wells,F,04/27/1963,+13602344225,traceywells@gmail.com,medicare
+628,Matthew Smith,Male,14-May-1953,412-094-4772,matthew_smith@yahoo.com,BlueCross
+629,Alexander Craig,m,27-Oct-1979,327.617.9480,"alexander_craig@gmail,com",Medicaid
+630,Mr. Devin Cooper,m,"May 23, 1979",+11602119158,mr..devin.cooper@gmail.com,Aetna Inc.
+631,Ryan Jackson,Male,02-14-91,986.478.6862,ryan_jackson@outlook.com,Aetna
+632,Jamie Brown,Female,07-22-88,(474) 083-7819,jamie.brown@yahoo.com,Medicare
+633,Andrew Carter,Male,12-Dec-1966,unknown,andrew.carter@gmial.com,Blue Cross
+634,William Ramirez,m,06-Dec-1984,708.213.9865,william_ramirez@yahoo.com,medicaid
+635,Cody Klein,Male,06/01/1988,372-055-0330,codyklein@gmail.com,Aetnaa
+636,Alicia Stone,female,"April 09, 1982",unknown,"aliciastone@gmail,com",aetna
+637,Mrs. Barbara Yates MD,f,"January 26, 1964",327.379.8979,mrs.barbarayatesmd@gmail.com,Blue Cross
+638,Alexa Pope,F,10-Apr-1995,unknown,alexa.pope at yahoo.com,bluecross
+639,William Robertson,M,03-Nov-1982,N/A,william_robertson@yahoo.com,Cigna
+640,Jaclyn Green,Female,09-12-76,0340153534,jaclyngreen@hotmail.com,UnitedHealth
+641,Amanda Morris,FEMALE,03/12/1958,N/A,amanda.morris@outlook.com,CIGNA
+642,Nathan Patrick,male,07-Jul-1986,,nathan.patrick@gmial.com,medicare
+643,Kimberly Davis,f,12/26/1995,unknown,,medicare
+644,Benjamin Baker,m,1991-04-07,unknown,benjamin.baker@yahoo.com,Aetna
+645,Christopher Davis,Male,03-17-60,+18161255904,christopherdavis@gmial.com,BLUECROSS
+646,Steven Wilson,m,11/10/1940,2304660012,stevenwilson@yahoo.com,Medi-care
+647,Joseph Ellis,MALE,"December 18, 2007",N/A,joseph_ellis@yahoo.com,cigna
+648,Alexandra Moss,FEMALE,04-30-03,460-422-7634,,Blue-Cross
+649,Tracy Rodriguez,F,05/14/1985,(573) 472-4358,tracy.rodriguez@hotmail.com,Aetna Inc.
+650,Mrs. Yvonne Nichols,f,26-Mar-1979,N/A,,medicare
+651,Rachel Cisneros,f,"November 06, 1965",7687849477,rachel_cisneros@gmial.com,UHC
+652,Mary Lane,Female,28-Jun-1999,(618) 489-7422,mary_lane at gmail.com,United Health
+653,Sharon Cain,Female,2003-03-03,6821215649,sharoncain@outlook.com,medicaid
+654,Heather Kelly,FEMALE,07/08/1979,4111973881,heather.kelly@gmail.com,Blue-Cross
+655,Julie Smith,female,08/11/1987,5948821884,julie.smith@outlook.com,Aetna
+656,Jennifer Johnson,FEMALE,"October 11, 1962",unknown,jennifer_johnson@hotmail.com,Cigna Health
+657,Diana Pham,female,14-Apr-1972,604.986.0372,diana.pham@hotmail.com,Cigna Health
+658,Nicholas Brennan,male,10-12-69,+12031978999,nicholas_brennan at hotmail.com,Aetnaa
+659,Anthony Davis,M,"June 02, 1984",+14713171978,anthonydavis@yahoo.com,Aetnaa
+660,Phyllis Garcia,Female,1934-07-08,unknown,phyllis.garcia@gmail.com,Aetna
+661,Lori Jones,female,"July 21, 1998",821.072.8878,lori_jones@hotmail.com,United Health
+662,John Chan,M,,6160881972,john_chan@gmail.com,Aetnaa
+663,Dale Larson,M,24-Oct-2006,unknown,dalelarson@outlook.com,BLUECROSS
+664,Stephanie Smith,FEMALE,14-Nov-2002,N/A,stephanie_smith@gmail.com,medicaid
+665,Chad Walter,Male,24-Oct-1993,+19069685746,"chad_walter@gmail,com",Medi-care
+666,Alejandro Owen,Male,"July 12, 1949",139-521-5016,alejandro.owen@yahoo.com,Blue Cross
+667,Rodney Price,Male,07-31-76,350.842.4319,rodneyprice at gmail.com,None
+668,Courtney Taylor,FEMALE,10-21-92,+10041691053,courtney.taylor@gmial.com,unitedhealth
+669,Brian Buck,male,"October 31, 1973",646-339-5348,brianbuck@gmail.com,Self-Pay
+670,April Smith,f,1981-03-23,unknown,april.smith@yahoo.com,bluecross
+671,Frank Hubbard,MALE,23-May-1991,775.123.9597,"frank_hubbard@gmail,com",aetna
+672,Glenn Green,MALE,"April 29, 2009",(236) 024-4654,glenn.green@hotmail.com,Aetna
+673,Joel Thomas,Male,,0730871564,"joel.thomas@gmail,com",BLUECROSS
+674,Karen Cooley,F,02-12-77,1754380274,karen_cooley@hotmail.com,
+675,Ryan Gordon,male,1938-04-07,029-254-6862,ryangordon@gmial.com,medicaid
+676,Charlene Black,F,05/26/1963,,charlene_black@gmail.com,Aetnaa
+677,Angel Butler,Male,07/04/1970,632.713.5386,angelbutler@outlook.com,unitedhealth
+678,Melissa Howard,f,06-23-90,879.060.4886,melissahoward@gmial.com,None
+679,Cynthia Brown,female,07/17/2003,0508927396,cynthiabrown@outlook.com,unitedhealth
+680,Tyler Murphy,male,"May 15, 1986",535.670.7897,tylermurphy@hotmail.com,Aetnaa
+681,Gerald Scott,Male,04-06-04,(384) 227-3627,gerald.scott@yahoo.com,UnitedHealth
+682,Christopher Mccarthy,MALE,,N/A,christophermccarthy at gmial.com,UnitedHealth
+683,Amy Phillips,f,1949-07-30,869-830-5216,amy_phillips@gmail.com,self pay
+684,Aimee Silva,Female,1986-08-25,698-014-2647,aimee_silva@outlook.com,cigna
+685,Antonio Payne,Male,09-Nov-1962,316-370-5004,antonio_payne@yahoo.com,unitedhealth
+686,Christine Gutierrez,f,10/15/1994,N/A,christinegutierrez@gmial.com,Medicaid
+687,Sydney Smith MD,f,1988-03-17,unknown,sydneysmithmd@gmial.com,CIGNA
+688,Danny Murray,M,1998-03-27,+11291635049,"dannymurray@gmail,com",unitedhealth
+689,Anthony Rivas,m,08/22/2023,N/A,anthony.rivas@gmial.com,UHC
+690,Mark Brooks,m,04-01-82,640-675-6020,mark_brooks@gmial.com,Aetna Inc.
+691,Maurice Nielsen,MALE,"January 25, 1979",N/A,mauricenielsen@yahoo.com,CIGNA
+692,Andrew Perez,m,07/16/1960,320.235.1025,andrewperez@gmial.com,Cigna Health
+693,Robert Cooper,Male,12/26/1965,N/A,robert.cooper@gmail.com,Medicaid
+694,Rachel Hanson,FEMALE,"September 15, 1964",362-962-0805,rachel.hanson@yahoo.com,Cigna
+695,Patrick Cooke,MALE,03/25/2001,412-907-5965,patrickcooke@gmail.com,medicare
+696,Logan Mendez,M,22-May-1972,(763) 177-4954,loganmendez@yahoo.com,self pay
+697,Susan Cruz,f,1949-11-23,+17591922671,susan_cruz@hotmail.com,UnitedHealth
+698,Ariel Watson,Female,1974-03-13,,arielwatson@gmial.com,Cigna Health
+699,Bethany Henderson,f,03-Oct-1944,unknown,"bethany_henderson@gmail,com",Medi-care
+700,Pamela Johnson,f,06/27/1941,240-321-1535,"pamela.johnson@gmail,com",medicare
+701,Evan Nelson,Male,,(430) 877-9724,evannelson@hotmail.com,Aetna
+702,Valerie Brooks,FEMALE,1994-12-08,unknown,valerie.brooks@outlook.com,MEDICARE
+703,Joshua Vasquez,MALE,1996-09-13,(333) 299-8651,joshua_vasquez@outlook.com,aetna
+704,Luis Brown,male,07/08/2012,640-858-5883,luis.brown at gmail.com,BlueCross
+705,Kimberly Kaufman,Female,05/14/1992,(620) 846-7292,"kimberlykaufman@gmail,com",Cigna Health
+706,Thomas Atkins,MALE,1956-09-19,,thomasatkins@outlook.com,Self-Pay
+707,Emma Brooks,Female,"April 03, 2026",225-018-2562,emmabrooks@gmial.com,None
+708,William West,M,2001-12-07,+12012234149,william_west@yahoo.com,UnitedHealth
+709,Kirk French,male,1984-01-06,,"kirk.french@gmail,com",medicare
+710,Matthew Foster,MALE,"April 19, 1999",N/A,matthew_foster@yahoo.com,MEDICAID
+711,Russell Holland,male,1991-11-17,0193353892,"russell.holland at gmail,com",unitedhealth
+712,Edward Ford,MALE,10-Aug-1992,(006) 082-7705,edward_ford@gmial.com,medicaid
+713,James Mclean,M,"December 23, 1986",unknown,james.mclean@gmial.com,MEDICARE
+714,Carrie Nelson,F,05/13/1996,3133610944,carrie_nelson@gmial.com,Medicaid
+715,Traci Evans,F,10-22-97,+14413727768,tracievans@yahoo.com,None
+716,Tiffany Shannon,F,12-Sep-1962,+19429046175,tiffany.shannon@outlook.com,UHC
+717,Brett Pierce,m,09-Oct-1960,9932420248,brett_pierce at outlook.com,UnitedHealth
+718,Elizabeth Ingram,f,05-Mar-2009,unknown,elizabeth_ingram@hotmail.com,MEDICAID
+719,Zachary Martin,MALE,2025-09-28,626-890-4723,zachary_martin@gmial.com,N/A
+720,Nicholas Adams,MALE,"January 30, 1960",3855742164,nicholasadams at gmial.com,medicaid
+721,Penny Morrison,FEMALE,"August 05, 2006",(814) 604-7614,penny.morrison@gmail.com,
+722,Jonathan Knox,m,,+10661875646,jonathan.knox@gmail.com,aetna
+723,Bonnie Mcdowell,female,2012-11-08,(541) 858-9900,bonniemcdowell@gmial.com,
+724,Karen Dominguez,FEMALE,"December 19, 1955",5078604356,karendominguez@gmail.com,Cigna Health
+725,Jeffrey Rogers,m,1931-08-22,,jeffreyrogers@hotmail.com,Aetna Inc.
+726,Michael Wallace,MALE,10/18/1977,,michael_wallace@outlook.com,self pay
+727,Leslie Sanchez,f,31-Oct-1982,+13067182226,"leslie_sanchez@gmail,com",Aetna
+728,Shannon Pruitt,F,,878-865-3859,shannonpruitt at gmail.com,unitedhealth
+729,Amber Ruiz,Female,1966-03-18,428.987.6055,amber_ruiz@gmial.com,Cigna Health
+730,Sarah Walsh,F,05/27/1970,048.618.6706,sarah_walsh@outlook.com,Cigna Health
+731,Cody Brown,Male,1961-05-19,073-992-8919,"codybrown@gmail,com",
+732,Tara Henry,f,01-Dec-1993,N/A,tara_henry@gmial.com,Cigna Health
+733,Laurie Moore,Female,23-May-1975,,laurie.moore@hotmail.com,bluecross
+734,Michael Nichols,MALE,06/22/1992,N/A,michael.nichols@gmail.com,Aetna Inc.
+735,James White,m,09-18-02,+10549824388,jameswhite@yahoo.com,Aetnaa
+736,Diana Hartman,female,08/17/1981,N/A,dianahartman@hotmail.com,medicaid
+737,Gregg Brewer,MALE,17-Jan-2000,9281503701,gregg_brewer@gmail.com,BlueCross
+738,Taylor Madden,F,03-18-58,0308808172,"taylor_madden@gmail,com",medicare
+739,Kendra Burke,FEMALE,31-Dec-1998,unknown,kendra.burke@hotmail.com,self pay
+740,Dr. Catherine Lucas,female,"May 08, 1974",806.919.6127,dr.catherinelucas at gmial.com,cigna
+741,Casey Grant,m,1993-11-15,170-263-4443,caseygrant@gmial.com,Aetna Inc.
+742,Kurt Mccoy,MALE,11/29/1975,+17012042425,kurt.mccoy@outlook.com,United Health
+743,Kyle Richards,MALE,20-Mar-1992,302.849.7603,"kyle_richards@gmail,com",N/A
+744,Matthew Cole,Male,"February 24, 2007",,matthew.cole@hotmail.com,medicaid
+745,Paul Allen,m,03-22-72,5536481875,paulallen@outlook.com,Cigna
+746,Diana Smith,f,"April 23, 1986",8215977385,diana_smith@hotmail.com,AETNA
+747,Michael Jenkins,MALE,1975-10-10,(066) 799-8649,,MEDICARE
+748,Jacqueline Collins,F,04/20/1990,N/A,jacqueline.collins@gmail.com,Medi-care
+749,Janet Sanders,female,"March 15, 2008",235.699.9299,janetsanders@gmial.com,Aetnaa
+750,Morgan Wright,FEMALE,10-Jan-1960,8877792560,morganwright@gmial.com,Aetnaa
+751,David Fox,M,1966-11-28,(315) 398-3912,davidfox@outlook.com,MEDICAID
+752,James Johnson PhD,MALE,"June 04, 1993",6291430491,james_johnson_phd@gmail.com,CIGNA
+753,Bailey Harris,F,03/01/1980,unknown,baileyharris@outlook.com,
+754,Richard Case,Male,05/20/1961,920.823.5309,richardcase@gmail.com,MEDICAID
+755,Willie Patterson,MALE,06-Oct-1990,unknown,,United Health
+756,Bradley Hopkins,MALE,,+16618695724,bradley_hopkins@gmial.com,unitedhealth
+757,Aaron Wright,male,"September 30, 1976",unknown,aaronwright@gmail.com,N/A
+758,Jon Simpson,m,,(036) 192-0259,jonsimpson at gmail.com,MEDICAID
+759,Kevin Bowen,male,01-Nov-1963,370-342-4447,kevin.bowen@gmial.com,unitedhealth
+760,Lee Chan,M,,862-351-0765,leechan@outlook.com,Medicaid
+761,Nicole Jones,FEMALE,08-21-96,173-289-5145,nicole.jones@yahoo.com,self pay
+762,Valerie Johnson,Female,"November 02, 1968",(055) 811-5744,valeriejohnson@hotmail.com,Aetna Inc.
+763,Manuel Caldwell,male,02/05/2004,077.004.0930,manuel_caldwell@yahoo.com,MEDICAID
+764,Francis Collins,M,25-Feb-1941,N/A,franciscollins@yahoo.com,cigna
+765,Pamela Rodgers,f,,+18864078802,pamelarodgers@outlook.com,AETNA
+766,Christopher Wolfe,MALE,21-Mar-1971,unknown,christopher_wolfe at gmail.com,Aetna
+767,Julie Baker,Female,06-Mar-1973,670.898.7092,,medicaid
+768,Michael Wilson,MALE,07/30/1974,113-266-1158,,aetna
+769,Gina Williams,f,"January 12, 1991",119.604.7220,ginawilliams@hotmail.com,Aetnaa
+770,Kyle Ruiz,Male,"October 19, 1975",unknown,,Cigna Health
+771,Donna Reese,FEMALE,2000-03-31,676-626-2359,donna_reese@gmial.com,medicaid
+772,April Hall,Female,21-Feb-1971,8402578703,april_hall@gmail.com,Blue Cross
+773,Jose Williams,MALE,1963-09-27,unknown,"jose_williams@gmail,com",UnitedHealth
+774,Jeffrey Monroe,MALE,"March 11, 1989",+10912030252,jeffreymonroe@outlook.com,AETNA
+775,Dennis Moore,m,04-16-93,unknown,"dennis.moore at gmail,com",Aetna
+776,Joseph Williams,MALE,02-13-06,544-920-5489,joseph_williams@yahoo.com,aetna
+777,Dustin Murphy,Male,04/11/1952,+18189655834,,bluecross
+778,Sarah Gill,F,21-Dec-1991,(952) 179-7056,"sarah_gill@gmail,com",AETNA
+779,David Cain,Male,10/30/1984,N/A,davidcain@outlook.com,AETNA
+780,Craig Marsh,Male,"September 28, 1974",(015) 301-7316,craigmarsh@gmial.com,Aetna Inc.
+781,Anna Henderson,Female,28-Oct-1975,0522441339,anna.henderson@yahoo.com,unitedhealth
+782,Jeremy Baker,M,"May 24, 1967",,jeremy_baker@gmial.com,UHC
+783,Wayne Dennis,M,07-20-89,N/A,wayne.dennis at gmail.com,unitedhealth
+784,Jeffrey Manning,m,2004-01-23,656-183-3597,jeffreymanning at gmial.com,N/A
+785,Meagan Stevens,female,,237-718-4301,meaganstevens at gmail.com,Medi-care
+786,Christopher Morrison,M,1992-10-02,329-732-3964,christopher.morrison@yahoo.com,UHC
+787,Cody Castro,M,11-24-00,(676) 992-4277,,unitedhealth
+788,Lisa Fletcher,female,1987-08-17,(023) 209-1401,lisafletcher@gmail.com,
+789,Chelsea Juarez,Female,04/14/1955,unknown,chelsea.juarez@yahoo.com,Cigna
+790,Megan Rivera,female,"August 07, 1989",(526) 075-6999,"meganrivera@gmail,com",Aetnaa
+791,Kristen Walker,f,03-11-89,3322622777,"kristen.walker@gmail,com",MEDICAID
+792,Christina Jones,Female,03-08-82,N/A,"christina_jones@gmail,com",Blue Cross
+793,Frances Edwards,female,19-Feb-1990,(074) 027-4067,frances.edwards@gmial.com,N/A
+794,Jacob Jackson,m,05-21-83,N/A,jacobjackson@gmial.com,N/A
+795,Heather Bradford,FEMALE,11/08/1970,4974597931,heather.bradford@gmial.com,unitedhealth
+796,Claudia Matthews,FEMALE,04-10-64,+19149860995,claudiamatthews@gmail.com,BLUECROSS
+797,Alexis Campbell,FEMALE,10-08-60,(432) 239-4612,"alexiscampbell@gmail,com",None
+798,Michelle Willis,Female,20-Oct-1939,485.340.0127,michellewillis@outlook.com,Medicaid
+799,Michael Calhoun,MALE,06-20-70,8474225678,michaelcalhoun@gmail.com,aetna
+800,Austin Palmer,Male,19-Dec-1936,(887) 058-4168,austin.palmer@gmail.com,Medicaid
